@@ -1,0 +1,180 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0f0f0f;
+color:white;
+line-height:1.6;
+}
+
+/* NAVBAR */
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:black;
+position:fixed;
+width:100%;
+z-index:1000;
+}
+
+.logo{
+font-family:'Great Vibes',cursive;
+font-size:38px;
+}
+
+nav a{
+margin-left:25px;
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff3c00;
+}
+
+/* HERO */
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:160px 80px 100px;
+gap:60px;
+}
+
+.hero-text h1{
+font-size:48px;
+}
+
+.hero-text span{
+font-family:'Great Vibes',cursive;
+font-size:60px;
+}
+
+.hero-img img{
+width:360px;
+border-radius:20px;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+background:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* SERVICES */
+.services{
+padding:80px 60px;
+text-align:center;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:25px;
+margin-top:40px;
+}
+
+.card{
+background:#1a1a1a;
+padding:30px;
+border-radius:12px;
+width:260px;
+}
+
+/* PORTFOLIO */
+.portfolio{
+padding:80px 60px;
+text-align:center;
+}
+
+.first-photo{
+width:40%;
+border-radius:15px;
+margin:20px 0;
+}
+
+.about-big{
+background:#1a1a1a;
+padding:40px;
+max-width:700px;
+margin:30px auto;
+border-radius:12px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+margin-top:30px;
+}
+
+.gallery img{
+width:100%;
+border-radius:12px;
+}
+
+/* CONTACT */
+.contact{
+padding:80px 60px;
+text-align:center;
+}
+
+input,textarea{
+width:320px;
+padding:12px;
+margin:10px auto;
+display:block;
+border:none;
+border-radius:6px;
+}
+
+.social a{
+display:inline-block;
+margin:10px;
+padding:10px 20px;
+background:#1a1a1a;
+border-radius:6px;
+text-decoration:none;
+color:white;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:black;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+padding:140px 30px;
+}
+
+.cards{
+flex-direction:column;
+align-items:center;
+}
+
+.gallery{
+grid-template-columns:1fr;
+}
+
+.first-photo{
+width:90%;
+}
+
+}
